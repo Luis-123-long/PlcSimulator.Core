@@ -17,7 +17,11 @@ namespace PlcSimulator.Core
 
         public string Unit { get; }
 
-        
+        public DeviceInfoAttribute(string name, string unit = "")
+        {
+           Name = name;
+
+        }
 
     }
 }
