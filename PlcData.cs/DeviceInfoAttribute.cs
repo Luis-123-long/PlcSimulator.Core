@@ -17,7 +17,7 @@ namespace PlcSimulator.Core
 
         public string Unit { get; }
 
-
+        
 
     }
 }
