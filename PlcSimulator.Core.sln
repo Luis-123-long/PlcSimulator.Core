@@ -5,6 +5,12 @@ VisualStudioVersion = 17.13.35806.99
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlcSimulator.Core", "PlcData.cs\PlcSimulator.Core.csproj", "{E75211D6-B500-4446-90EA-F8AEA911A744}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RaceConditionTest", "RaceConditionTest\RaceConditionTest.csproj", "{B8964EDB-E0D8-4512-8C43-AC1FB3EDFB9E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Week1", "Week1", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Week2", "Week2", "{E6D01055-58A3-4912-97C2-3B59FFFFB744}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,9 +21,17 @@ Global
 		{E75211D6-B500-4446-90EA-F8AEA911A744}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E75211D6-B500-4446-90EA-F8AEA911A744}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E75211D6-B500-4446-90EA-F8AEA911A744}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8964EDB-E0D8-4512-8C43-AC1FB3EDFB9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8964EDB-E0D8-4512-8C43-AC1FB3EDFB9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8964EDB-E0D8-4512-8C43-AC1FB3EDFB9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8964EDB-E0D8-4512-8C43-AC1FB3EDFB9E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E75211D6-B500-4446-90EA-F8AEA911A744} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B8964EDB-E0D8-4512-8C43-AC1FB3EDFB9E} = {E6D01055-58A3-4912-97C2-3B59FFFFB744}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {3899D43E-5022-41D2-AB2E-B09C5768AB30}
